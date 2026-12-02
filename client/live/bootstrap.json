@@ -11,14 +11,14 @@
   "clientJvm17Arguments": [],
   "artifacts": [
     {
-      "hash": "6f65b6243f909fa08e2444cdde384ff247096967f44d7926018d1ddd3a38a142",
+      "hash": "ae2339b95bd5dffeb9e7a74c45e08c03d737ac4a6a009c6686c2a420c69664de",
       "name": "gamepack.jar",
       "path": "https://xyrion.io/game/gamepack.jar",
-      "size": 22454843
+      "size": 22455939
     }
   ],
   "updates": [],
   "dependencyHashes": {
-    "gamepack.jar": "6f65b6243f909fa08e2444cdde384ff247096967f44d7926018d1ddd3a38a142"
+    "gamepack.jar": "ae2339b95bd5dffeb9e7a74c45e08c03d737ac4a6a009c6686c2a420c69664de"
   }
 }
