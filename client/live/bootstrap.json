@@ -6,12 +6,16 @@
   "launcherJvm17MacArguments": [],
   "launcherJvm17WindowsArguments": [],
   "clientJvmArguments": [],
-  "clientJvm9Arguments": ["--add-opens=java.desktop/sun.awt=ALL-UNNAMED"],
+  "clientJvm9Arguments": [
+    "--add-opens=java.desktop/sun.awt=ALL-UNNAMED"
+  ],
   "clientJvm17MacArguments": [],
-  "clientJvm17Arguments": ["--add-opens=java.desktop/sun.awt=ALL-UNNAMED"],
+  "clientJvm17Arguments": [
+    "--add-opens=java.desktop/sun.awt=ALL-UNNAMED"
+  ],
   "artifacts": [
     {
-      "hash": "8359dfc62dc385af4bfdf8ead9898420d90537f20c11635b339022370f2b3948",
+      "hash": "fc442c7bb26bbfbe08d5552b2108497b560222c63898351c21980cd3d92b5695",
       "name": "gamepack.jar",
       "path": "https://xyrion.io/game/gamepack.jar",
       "size": 22472507
@@ -19,6 +23,6 @@
   ],
   "updates": [],
   "dependencyHashes": {
-    "gamepack.jar": "8359dfc62dc385af4bfdf8ead9898420d90537f20c11635b339022370f2b3948"
+    "gamepack.jar": "fc442c7bb26bbfbe08d5552b2108497b560222c63898351c21980cd3d92b5695"
   }
 }
