@@ -6,9 +6,9 @@
   "launcherJvm17MacArguments": [],
   "launcherJvm17WindowsArguments": [],
   "clientJvmArguments": [],
-  "clientJvm9Arguments": [],
+  "clientJvm9Arguments": ["--add-opens=java.desktop/sun.awt=ALL-UNNAMED"],
   "clientJvm17MacArguments": [],
-  "clientJvm17Arguments": [],
+  "clientJvm17Arguments": ["--add-opens=java.desktop/sun.awt=ALL-UNNAMED"],
   "artifacts": [
     {
       "hash": "8359dfc62dc385af4bfdf8ead9898420d90537f20c11635b339022370f2b3948",
